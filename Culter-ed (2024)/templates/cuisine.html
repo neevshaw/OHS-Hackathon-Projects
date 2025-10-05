@@ -1,0 +1,138 @@
+<html>
+    <head>
+        <title>Cuisine</title>
+      <link rel="icon" type="image/x-icon" href="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/favicon.png?v=1725314450906">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </head>
+    <body style="background-color: blanchedalmond;">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="/">Cultur<span style="color:red;">ED</span></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav" style="position:absolute; transform: translate(-50%,-50%); top:50%; left:50%; font-size:20px;">
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <strong><a class="nav-link active" href="#">Cuisine</a></strong>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/celebrate">Celebrate</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/country">Country</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/cultivate">Cultivate</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/connect">Connect</a>
+                  </li>
+                  <li class="nav-item dropdown" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link dropdown-toggle" href="#" id="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Choose Culture!
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#" onclick="localStorage.setItem('Culture', 1); reset();">Indian</a></li>
+                      <li><a class="dropdown-item disabled" href="#" onclick="localStorage.setItem('Culture', 2); reset();">More Cultures Coming Soon!</a></li>
+              
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <center>
+    
+            <div id="cul1" style="display: none;">
+              <div>
+                <img width="100%" src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/cuisinebg.jpg?v=1725304945182">
+                <h1 style="font-size:100px; position:absolute; transform: translate(-50%, -50%); top: 45%; left: 50%; color: white;">Cuisine</h1>
+            </div>
+            <br>
+            <br>
+            <br>
+            <h1 style="font-size:45px;">About Indian Cuisine</h1>
+            <p style="font-size:25px; width:60%;">Indian cuisine consists of many different herbs and spices to make curries, chutneys, rice and vegetable dishes, tandoor-cooked meats, fried snacks, and sweets. Indian dishes vary between geographical regions, as well as commonly available ingredients and religious restrictions.
+            </p>
+            <br>
+            <br>
+            <h1 style="font-size:45px;">Common Recipes</h1>
+            <br>
+            <div style="height:60%; display:flex;">
+              <div style="width:50%; align-content:center; align-items:center;">
+                <div style="width:70%; align-content:center;">
+                  <br>
+                  <p style="font-size: 25px; text-align: center;"><strong>Chicken Tikka Masala</strong> is a popular dish featuring marinated chicken pieces grilled or baked and then simmered in a rich, creamy tomato-based sauce with spices like cumin, coriander, and garam masala. Often served with naan or rice, this dish combines Indian flavors with a creamy, flavorful sauce, and is known for its balance of spice and creaminess. Its origins are debated, but it's widely enjoyed globally, particularly in the UK.<br><br><a target="_blank" class="btn btn-primary" role="button" style="font-size: 20px;" href="https://www.youtube.com/watch?v=yLAnwRl1Cas">Watch how to make it!</a></p>
+                </div>
+              </div>
+              <div style="width:50%; align-items:center; position: relative;">
+                <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/ct.png?v=1725304951982" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); width:80%;">
+              </div>
+           </div>
+           <br>
+           <hr style="height:10px;">
+           <div style="height:60%; display:flex;">
+            <div style="width:50%; align-items:center; position: relative;">
+              <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/samosa.png?v=1725304948997" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); width:80%;">
+            </div>
+            <div style="width:50%; align-content:center; align-items:center;">
+              <div style="width:70%; align-content:center;">
+                <br>
+                <p style="font-size: 25px; text-align: center;"><strong>Samosas</strong> are a popular Indian snack consisting of a crispy, fried pastry filled with a savory mixture of spiced potatoes, peas, and sometimes meat. Often triangular or cone-shaped, samosas are known for their flavorful, spiced filling and crunchy exterior. They are commonly enjoyed with chutneys or yogurt and are a favorite at parties and street food stalls.<br><br><a class="btn btn-primary" target="_blank" role="button" style="font-size: 20px;" href="https://www.youtube.com/watch?v=3OZn-iCGf5s">Watch how to make it!</a></p>
+              </div>
+            </div>
+            
+            </div>
+            <hr style="height:10px;">
+            <div style="height:60%; display:flex;">
+              <div style="width:50%; align-content:center; align-items:center;">
+                <div style="width:70%; align-content:center;">
+                  <br>
+                  <p style="font-size: 25px; text-align: center;"><strong>Gulab Jamun</strong> is a popular sweet made from dough balls of milk solids (often khoya) that are deep-fried until golden brown. These hot, crispy balls are then soaked in a fragrant syrup flavored with rose water and cardamom. The result is a sweet, soft, and syrupy treat that's both rich and comforting.<br><br><a class="btn btn-primary" role="button" style="font-size: 20px;" target="_blank" href="https://www.youtube.com/watch?v=QFvd7u_YjVk">Watch how to make it!</a></p>
+                </div>
+              </div>
+              <div style="width:50%; align-items:center; position: relative;">
+                <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/gj.png?v=1725304946879" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); height:95%;">
+              </div>
+              
+           </div>
+           <hr style="height:10px;">
+           <div style="height:60%; display:flex;">
+            <div style="width:50%; align-items:center; position: relative;">
+              <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/ml.png?v=1725304947644" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); height:95%;">
+            </div>
+            <div style="width:50%; align-content:center; align-items:center;">
+              <div style="width:70%; align-content:center;">
+                <br>
+                <p style="font-size: 25px; text-align: center;"><strong>Mango Lassi</strong> is a refreshing drink made by blending ripe mangoes with yogurt, sugar, and a touch of cardamom. It's creamy, tangy, and sweet, offering a cooling and flavorful way to enjoy the tropical taste of mangoes. Perfect for a hot day or as a complement to spicy meals.<br><br><a class="btn btn-primary" target="_blank" role="button" style="font-size: 20px;" href="https://www.youtube.com/watch?v=xqir4h6rYJw">Watch how to make it!</a></p>
+              </div>
+            </div>
+            
+            </div>
+          </div>
+            <div id="cul2" style="display: none;">
+                <p>This is the div for Culture 2</p>
+            </div>
+            <div id="cul3" style="display: none;">
+                <p>This is the div for Culture 3</p>
+            </div>
+          </center>
+          <script>
+            var divs = [null, document.getElementById("cul1"), document.getElementById("cul2"), document.getElementById("cul3")];
+            var cultures = ["", "Indian", "Culture 2", "Culture 3"];
+            var cul = 1;
+            reset();
+            function reset() {
+                divs[cul].style.display = "none";
+                cul = localStorage.getItem("Culture");
+                document.getElementById("dropdown").innerHTML = cultures[cul];
+                divs[cul].style.display = "block";
+            }
+          </script>
+    </body>
+</html>

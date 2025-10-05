@@ -1,0 +1,371 @@
+<html>
+    <head>
+        <title>OtherSide (Version 6.7)</title>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <link rel="icon" type="image/x-icon" href="static/favicon.png">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+        <style>
+            h4 {
+                font-family: 'Montserrat', sans-serif;
+                margin-top: 1.5rem;
+            }
+            .button {
+                padding: 10px 50px;
+                border: none;
+                border-radius: 50px;
+                cursor: pointer;
+                font-weight: bold;
+                font-size: 1.5rem;
+            }
+            .nav-item {
+                font-family: 'Montserrat', sans-serif;
+            }
+            .action-btn {
+                background-color: #2a76c1;
+                border-color: #2a76c1;
+                border-radius: 20px;
+                width: 110px;
+                font-family: 'Montserrat', sans-serif;
+            }
+            svg {
+                transform: rotate(-90deg);
+                width: 220px;
+                height: 220px;
+            }
+
+            .circle-bg {
+                fill: none;
+                stroke: #0b0c10;
+                stroke-width: 16;
+            }
+
+            .circle {
+                fill: none;
+                stroke: #2a76c1;
+                stroke-width: 16;
+                stroke-linecap: round;
+                transition: stroke-dashoffset 0.2s linear;
+            }
+
+            .time {
+                position: absolute;
+                font-size: 2.5rem;
+                font-weight: bold;
+            }
+
+            .controls {
+                margin-top: 10px;
+            }
+            .reset { background: #f3585c; color: white; }
+
+            .mdl {
+                display: none;
+                position: fixed;
+                top: 0; left: 0; right: 0; bottom: 0;
+                background: rgba(0,0,0,0.6);
+                justify-content: center;
+                align-items: center;
+            }
+
+            .mdl-content {
+                background: white;
+                padding: 20px;
+                width:25%;
+                border-radius: 10px;
+                text-align: center;
+            }
+
+            .mdl button {
+                margin: 10px;
+            }
+
+            .mdl-cancel {
+                padding: 10px 18px;
+                border: none;
+                border-radius: 50px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+    
+            .mdl-reset {
+                background: #2a76c1;
+                color: white;
+                padding: 10px 18px;
+                border: none;
+                border-radius: 50px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body style="background-image: linear-gradient(to bottom right, #ffb6c1, #fef8c6);background-color: #ffb6c1;">
+        <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary justify-content-end">
+            <div class="container-fluid">
+                <a class="ms-3" href="/"><img width="100px;" class="navbar-brand" src="static/otherside.png"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav  nav-tabs justify-content-end">
+                        <li class="nav-item">
+                            <h5><a class="nav-link me-3" aria-current="page" href="/">Home</a></h5>
+                        </li>
+                        <li class="nav-item">
+                            <h5><a class="nav-link me-3" aria-current="page" href="/about-us">About Us</a></h5>
+                        </li>
+                        <li class="nav-item">
+                            <h5><a class="nav-link active me-3" aria-current="page" href="/otherside">Try it Out!</a></h5>
+                        </li>
+                        <li class="nav-item">
+                            <h5><a class="nav-link me-3" aria-current="page" href="/video">Video</a></h5>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="card text-bg-light position-absolute translate-middle-y mb-3 p-3 px-5" style="top: calc(50% + 38.235px); left: 5%; font-size:20px; width:60%; height: 75%; border-radius: 30px;">
+            <div class="container py-3">
+                <div class="row align-items-center">
+                    <div class="col-3">
+                        <h4 style="margin:0; float: left;">Following</h4>
+                    </div>
+                    <div class="col-9">
+                        <div class="row align-items-center">
+                            <div class="col align-self-center">
+                                <form style="margin:0" action="/get-followers" method="post">
+                                    <button class="action-btn btn btn-primary" type="submit" style="color: white;">Refresh</button>
+                                </form>
+                            </div>
+                            {% if followers|length > 0 %}
+                                <div class="col align-self-center">
+                                    <form style="margin:0" action="/trust" method="post">
+                                        <button class="action-btn btn btn-primary" type="submit" style="color: white;">Analyze</button>
+                                    </form>
+                                </div>
+                                <div class="col align-self-center">
+                                    <form style="margin:0" action="/diversify-feed" method="post">
+                                        <button class="action-btn btn btn-primary" type="submit" style="color: white; margin:0">Diversify</button>
+                                    </form>
+                                </div>
+                            {% endif %}
+                            <div class="col align-self-center">
+                                <form style="margin:0" action="/logout" method="post">
+                                    <button class="action-btn btn btn-danger" type="submit" style="background-color: #f3585c; border-color:#f3585c; color: white; margin:0">Logout</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="max-height: 85%; overflow-y: auto;">
+                <table class="table">
+                    <thead>
+                        <tr>
+                        <th scope="col">Username</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Trust Index</th>
+                        </tr>
+                    </thead>
+                    {% for user in followers %}
+                        {% if trust != {} %}
+                            {% if trust.get(user['username'], 'Not Available') == 'Not Available' %}
+                                <tr class="table-light">
+                                    <td>@{{ user['username'] }}</td>
+                                    <td>{{ user['full_name'] }}</td>
+                                    <td></td>
+                                </tr>
+                            {% elif trust[user['username']] == "NA" %}
+                                <tr class="table-light">
+                                    <td>@{{ user['username'] }}</td>
+                                    <td>{{ user['full_name'] }}</td>
+                                    <td>{{ trust[user['username']] }}/10</td>
+                                </tr>
+                            {% elif trust[user['username']] < 5 %}
+                                <tr class="table-danger">
+                                    <td>@{{ user['username'] }}</td>
+                                    <td>{{ user['full_name'] }}</td>
+                                    <td>{{ trust[user['username']] }}/10</td>
+                                </tr>
+                            {% else %}
+                                <tr class="table-success">
+                                    <td>@{{ user['username'] }}</td>
+                                    <td>{{ user['full_name'] }}</td>
+                                    <td>{{ trust[user['username']] }}/10</td>
+                                </tr>
+                            {% endif %}
+                        {% else %}
+                            <tr class="table-light">
+                                <td>@{{ user['username'] }}</td>
+                                <td>{{ user['full_name'] }}</td>
+                                <td>{{ trust[user['username']] }}/10</td>
+                            </tr>
+                        {% endif %}
+                    {% endfor %}
+                </table>
+            </div>
+        </div>
+
+        <div id="timer" class="card text-center text-bg-light position-absolute mb-3 p-3" style="pointer-events: none; filter: grayscale(100%); top: calc(50% + 38.235px); left: 95%; transform: translateX(-100%) translateY(-50%); font-size:20px; width:20%; height: 75%; border-radius: 30px;">
+             <div class="card-body text-center d-flex align-items-center">
+                <div class="mx-auto">
+                    <div style="position: relative;">
+                        <svg class="text-center">
+                            <circle class="circle-bg" cx="110" cy="110" r="100"/>
+                            <circle class="circle" cx="110" cy="110" r="100"/>
+                        </svg>
+                        <div class="time text-center" id="timeDisplay" style="top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            60:00
+                        </div>
+                    </div>
+                    <br>
+                    <div class="controls text-center">
+                        <button class="button reset" id="resetBtn">Reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="mdl" id="resetModal">
+            <div class="mdl-content">
+                <p>Are you sure you want to reset your feed?</p>
+                <button id="cancelReset" class='button mdl-cancel'>Cancel</button>
+                <button id="confirmReset" class="button mdl-reset">Confirm</button>
+            </div>
+        </div>
+
+        <div class="mdl" id="timeUpModal">
+            <div class="mdl-content">
+                <p>Time's Up! Thank you for using OtherSide!</p>
+                <button id="closeTimeUp" class='button mdl-reset'>OK</button>
+            </div>
+        </div>
+
+        <div class="modal fade" id="diversifyModal" tabindex="-1" aria-hidden="false">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Diversify your Feed!</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>We've analyzed your followers and determined that your account is mainly {{ modal['viewpoint'] }}.</p>
+                    <br>
+                    {% if modal['viewpoint'] != "moderate" %}
+                        <p>As such we've suggested the following people to follow to diversify your feed:</p>
+                        <ul>
+                            {% for name in modal['names'] %}
+                                <li>{{ name }}</li>
+                            {% endfor %}
+                        </ul>
+                        <form style="margin:0" action="/follow-people" method="post">
+                            <button class="btn btn-primary" type="submit" style="color: white;">Follow!</button>
+                        </form>
+                    {% else %}
+                        <p>You are already receiving a good mix of viewpoints!</p>
+                    {% endif %}
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+                </div>
+            </div>
+        </div>
+        
+        {% if modal != {} %}
+            <script>
+                var diversify = document.getElementById('diversifyModal');
+                var diversify = new bootstrap.Modal(diversify);
+                diversify.show();
+
+            </script>
+        {% endif %}
+
+        <script>
+            const circle = document.querySelector('.circle');
+            const display = document.getElementById('timeDisplay');
+            var card = document.getElementById("timer");
+
+            const totalSeconds = 300;
+            let remaining = totalSeconds;
+            let timer = null;
+
+            const radius = 100;
+            const circumference = 2 * Math.PI * radius;
+
+            circle.style.strokeDasharray = circumference;
+            circle.style.strokeDashoffset = 0;
+
+            function updateCircle() {
+                const percent = remaining / totalSeconds;
+                circle.style.strokeDashoffset = circumference * (1 - percent);
+            }
+
+            function updateDisplay() {
+                const m = Math.floor(remaining / 60);
+                const s = remaining % 60;
+                display.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+            }
+
+            function tick() {
+                if (remaining > 0) {
+                    remaining--;
+                    updateDisplay();
+                    updateCircle();
+                } else {
+                    clearInterval(timer);
+                    timer = null;
+                    card.style.pointerEvents = "none";
+                    card.style.filter = "grayscale(100%)";
+                    document.getElementById('timeUpModal').style.display = 'flex';
+                    fetch("/unfollow", {"method": "POST"});
+                }
+            }
+            
+            
+            const resetBtn = document.getElementById('resetBtn');
+            const resetModal = document.getElementById('resetModal');
+            const confirmReset = document.getElementById('confirmReset');
+            const cancelReset = document.getElementById('cancelReset');
+
+            resetBtn.onclick = () => {
+                resetModal.style.display = 'flex';
+            };
+
+            confirmReset.onclick = () => {
+                clearInterval(timer);
+                remaining = totalSeconds;
+                updateDisplay();
+                updateCircle();
+                card.style.pointerEvents = "none";
+                card.style.filter = "grayscale(100%)";
+                resetModal.style.display = 'none';
+                fetch("/unfollow", {"method": "POST"});
+            };
+
+            cancelReset.onclick = () => {
+                resetModal.style.display = 'none';
+            };
+            
+            const timeUpModal = document.getElementById('timeUpModal');
+            const closeTimeUp = document.getElementById('closeTimeUp');
+                closeTimeUp.onclick = () => {
+                timeUpModal.style.display = 'none';
+            };
+
+            updateDisplay();
+            updateCircle();
+        </script>
+
+        {% if time %}
+        <script>
+            card.style.pointerEvents = "auto";
+            card.style.filter = "none";
+            timer = setInterval(tick, 1000);
+        </script>
+        {% endif %}
+
+
+    </body>
+</html>

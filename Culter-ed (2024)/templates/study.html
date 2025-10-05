@@ -1,0 +1,444 @@
+<html>
+    <head>
+        <title>Study</title>
+      <link rel="icon" type="image/x-icon" href="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/favicon.png?v=1725314450906">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </head>
+    <body style="background-color: blanchedalmond;">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="/">Cultur<span style="color:red;">ED</span></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav" style="position:absolute; transform: translate(-50%,-50%); top:50%; left:50%; font-size:20px;">
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/cuisine">Cuisine</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/celebrate">Celebrate</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/country">Country</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <strong><a class="nav-link active" href="#">Cultivate</a></strong>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/connect">Connect</a>
+                  </li>
+                  <li class="nav-item dropdown" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link dropdown-toggle" id="dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Choose Culture!
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#" onclick="localStorage.setItem('Culture', 1); reset();">Indian</a></li>
+                      <li><a class="dropdown-item disabled" href="#" onclick="localStorage.setItem('Culture', 2); reset();">More Cultures Coming Soon!</a></li>
+                      
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <center>
+            <div id="cul1" style="display: none; font-size:20px;">
+                <div>
+                    <img width="100%" src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/culbg.png?v=1725304945946">
+                    <h1 style="font-size:100px; position:absolute; transform: translate(-50%, -50%); top: 45%; left: 50%; color: white;">Cultivate</h1>
+                </div>
+                <br>
+                <div id="carouselExampleIndicators" class="carousel slide carousel-dark" style="background-color: white; width:800px;">
+                    <div class="carousel-indicators">
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Quiz!"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 1"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 2"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 3"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 4"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 5"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div style="background-color: white; width:650px; height: 475px;">
+                                <div style="position: absolute; transform: translate(-50%,-50%);top:50%;left:50%;">
+                               <h1 style="font-size:50px; ">Quiz</h1>
+                               <p style="font-size:25px;">
+                                    Test your knowledge with a variety of intriguing questions!
+                                    </p>
+                              </div> 
+                            </div>
+                          </div>
+
+                      <div class="carousel-item">
+                        <div style="background-color: white; width:650px; height: 475px;">
+                            <br>
+                          <p style="width:70%;"> Which iconic monument, located in Agra, is one of the Seven Wonders of the World?
+                          </p>
+                            <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q1" id="q1a1" value="A">
+                          <label class="form-check-label" for="q1a1">
+                            Qutub Minar
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q1" id="q1a2" value="B">
+                          <label class="form-check-label" for="q1a2">
+                            India Gate
+
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q1" id="q1a3" value="C">
+                          <label class="form-check-label" for="q1a3">
+                            Taj Mahal
+
+                          </label>
+                        </div><div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q1" id="q1a4" value="D" >
+                          <label class="form-check-label" for="q1a4">
+                            Red Fort
+
+                          </label>
+                        </div>
+                        <br>
+                        <button class="btn btn-primary" style="font-size:20px;" onclick="check('q1', 'C')">Submit</button>
+                        <br>
+                        <br>
+                        <p id="outputq1"><br><br></p><br><br></div>
+                      </div>
+                        
+
+                      <div class="carousel-item">
+                        <div style="background-color: white; width:650px; height: 475px;">
+                            <br>
+                          <p style="width:70%;"> Which festival is known as the Festival of Lights and is celebrated with lamps, fireworks, and sweets? </p>
+                            <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q2" id="q2a1" value="A">
+                          <label class="form-check-label" for="q2a1">
+                            Holi
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q2" id="q2a2" value="B">
+                          <label class="form-check-label" for="q2a2">
+                            Diwali
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q2" id="q2a3" value="C">
+                          <label class="form-check-label" for="q2a3">
+                            Eid al-Fitr
+                          </label>
+                        </div><div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q2" id="q2a4" value="D" >
+                          <label class="form-check-label" for="q2a4">
+                            Pongal
+                          </label>
+                        </div>
+                        <br>
+                        <button class="btn btn-primary" style="font-size:20px;" onclick="check('q2', 'B')">Submit</button>
+                        <br>
+                        <br>
+                        <p id="outputq2"><br><br></p><br><br></div>
+                      </div>
+                      
+                      
+                      <div class="carousel-item">
+                        <div style="background-color: white; width:650px; height: 475px;">
+                            <br>
+                          <p style="width:70%;"> Which Indian sweet is made from deep-fried dough balls soaked in sugar syrup?
+                          </p>
+                            <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q3" id="q3a1" value="A">
+                          <label class="form-check-label" for="q3a1">
+                            Gulab Jamun
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q3" id="q3a2" value="B">
+                          <label class="form-check-label" for="q3a2">
+                            Rasgulla
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q3" id="q3a3" value="C">
+                          <label class="form-check-label" for="q3a3">
+                            Jalebi
+                          </label>
+                        </div><div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q3" id="q3a4" value="D" >
+                          <label class="form-check-label" for="q3a4">
+                            Barfi
+                          </label>
+                        </div>
+                        <br>
+                        <button class="btn btn-primary" style="font-size:20px;" onclick="check('q3', 'A')">Submit</button>
+                        <br><br>
+                        <p id="outputq3"><br><br></p><br><br></div>
+                      </div>
+
+                      <div class="carousel-item">
+                        <div style="background-color: white; width:650px; height: 475px;">
+                            <br>
+                          <p style="width:70%;">Which festival is known for its vibrant colors and throwing of powders?
+                          </p>
+                            <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q4" id="q4a1" value="A">
+                          <label class="form-check-label" for="q4a1">
+                            Diwali
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q4" id="q4a2" value="B">
+                          <label class="form-check-label" for="q4a2">
+                            Holi
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q4" id="q4a3" value="C">
+                          <label class="form-check-label" for="q4a3">
+                            Navratri
+                          </label>
+                        </div><div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q4" id="q4a4" value="D" >
+                          <label class="form-check-label" for="q4a4">
+                            Lohri
+                          </label>
+                        </div>
+                        <br>
+                        <button class="btn btn-primary" style="font-size:20px;" onclick="check('q4', 'B')">Submit</button>
+                        <br><br>
+                        <p id="outputq4"><br><br></p><br><br></div>
+                      </div>
+
+                      <div class="carousel-item">
+                        <div style="background-color: white; width:650px; height: 475px;">
+                            <br>
+                          <p style="width:70%;">Which city is known for its historic Red Fort and India Gate?
+                          </p>
+                            <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q5" id="q5a1" value="A">
+                          <label class="form-check-label" for="q5a1">
+                            Mumbai
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q5" id="q5a2" value="B">
+                          <label class="form-check-label" for="q5a2">
+                            Chennai
+                          </label>
+                        </div>
+                        <div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q5" id="q5a3" value="C">
+                          <label class="form-check-label" for="q5a3">
+                            New Delhi
+                          </label>
+                        </div><div class="form-check" style="width:150px;">
+                          <input class="form-check-input" type="radio" name="q5" id="q5a4" value="D" >
+                          <label class="form-check-label" for="q5a4">
+                            Kolkata
+                          </label>
+                        </div>
+                        <br>
+                        <button class="btn btn-primary" style="font-size:20px;" onclick="check('q5', 'C')">Submit</button>
+                        <br><br>
+                        <p id="outputq5"><br><br></p><br><br></div>
+                      </div>
+
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                  <br>
+                <div>
+                <h1>Extra Fun Facts!</h1>
+                <br>
+                <ul style="width: 40%;">
+                    <li style="text-align:left;">India celebrates over 200 festivals throughout the year, ranging from Diwali (Festival of Lights) to Holi (Festival of Colors) and Pongal (harvest festival).</li>
+                    <br>
+                    <li style="text-align:left;">Sanskrit, one of the oldest languages in the world, originated in India. It is the root of many Indian languages and has a rich literary tradition.</li>
+                    <br>
+                    <li style="text-align:left;">India is the largest producer of milk in the world, and dairy products are a staple in many Indian diets, featuring prominently in sweets and savory dishes.</li>
+                    <br>
+                    <li style="text-align:left;">Ayurveda, a traditional system of medicine that originated in India, dates back over 3,000 years. It emphasizes balance in the body’s energies through diet, herbs, and lifestyle.</li>
+                    <br>
+                    <li style="text-align:left;">India is home to architectural marvels including the Taj Mahal, ancient temples like those in Khajuraho, and modern wonders like the Lotus Temple in Delhi.</li>
+                    <br>
+                    <li style="text-align:left;">India has a rich tradition of clothing, including sarees for women and dhotis or kurta-pajamas for men. Each region has its own distinct style and fabric.</li>
+                    <br>
+                    <li style="text-align:left;">Indian art forms include classical dance styles like Bharatanatyam, Kathak, and Odissi, as well as folk arts such as Warli painting and Madhubani art.</li>
+                    <br>
+                    <li style="text-align:left;">India’s literary heritage includes ancient texts such as the Vedas and Upanishads, as well as modern works by authors like Rabindranath Tagore (Nobel Laureate) and Chetan Bhagat.</li>
+                    <br>
+                    <li style="text-align:left;">Indian weddings are known for their elaborate ceremonies and celebrations. Traditions vary widely across regions but often include vibrant attire, intricate rituals, and grand celebrations.</li>
+                    <br>
+                    <li style="text-align:left;">India is often referred to as the "Land of Spices." The country is a leading producer and exporter of spices such as black pepper, cardamom, and turmeric, which are integral to Indian cuisine.</li>
+                    <br>
+                  </ul>
+                  </div>
+                  <div>
+
+                <h2> Popular Languages and Common Phrases </h2> <br>
+            
+            <div id="carouselExample" class="carousel slide carousel-dark" style="width: 900px; height: 500px; background-color: white;">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="4" aria-label="Slide 5"></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <br>
+                  <br>
+                  <h4>Hindi</h4>
+                  <br>
+                  <p>
+                    Hello: नमस्ते (Namaste) <br>
+                    Thank you: धन्यवाद (Dhanyavaad)<br>
+                    How are you?: आप कैसे हैं? (Aap kaise hain?) [for males]<br>
+                    How are you?: आप कैसी हैं? (Aap kaisi hain?) [for females]<br>
+                    Yes: हाँ (Haan)<br>
+                    No: नहीं (Nahi)<br>
+                    Please: कृपया (Kripya)<br>
+                    Sorry: माफ कीजिए (Maaf kijiye)<br>
+                    Goodbye: अलविदा (Alvida)</p>
+                </div>
+                <div class="carousel-item">
+                  <br>
+                  <br>
+                  <h4>Bengali</h4>
+                  <br>
+                  <p>
+                  Hello: হ্যালো (Hyālō)<br>
+                  Thank you: ধন্যবাদ (Dhanyabād)<br>
+                  How are you?: আপনি কেমন আছেন? (Āpni kēman āchēn?) [formal]<br> 
+                  How are you?: তুমি কেমন আছো? (Tumi kēman āchō?) [informal]<br>
+                  Yes: হ্যাঁ (Hyām̐)<br>
+                  No: না (Nā)<br>
+                  Please: অনুগ্রহ করে (Onugraha karē)<br>
+                  Sorry: দুঃখিত (Duḥkhita)<br>
+                  Goodbye: বিদায় (Bidāẏa)<br>
+                  </p>
+                </div>
+                <div class="carousel-item">
+                  <br>
+                  <br>
+                  <h4>Telugu</h4>
+                  <br>
+                  <p>
+                    Hello: హలో (Halō) <br>
+                    Thank you: ధన్యవాదాలు (Dhan'yavādālu) <br>
+                    How are you?: మీరు ఎలా ఉన్నారు? (Mīru ēlā unnāru?) [formal] <br>
+                    How are you?: నీవు ఎలా ఉన్నావు? (Nīvu ēlā unnāvu?) [informal] <br>
+                    Yes: అవును (Avunu) <br>
+                    No: కాదు (Kādu) <br>
+                    Please: దయచేసి (Dayacēsi) <br>
+                    Sorry: క్షమించండి (Kṣamin̄caṇḍi) <br>
+                    Goodbye: వీడ్కోలు (Vīḍkōlu) <br>
+                  </p>
+                
+                </div>
+                <div class="carousel-item">
+                  <br>
+                  <br>
+                  <h4>Marathi</h4>
+                  <br>
+                  <p>
+
+                    Hello: हॅलो (Hello) <br>
+                    Thank you: धन्यवाद (Dhanyavād)<br>
+                    How are you?: तुम्ही कसे आहात? (Tumhī kasē āhāt?) [formal]<br>
+                    How are you?: तू कसा आहेस? (Tū kasā āhēs?) [informal, male]<br>
+                    How are you?: तू कशी आहेस? (Tū kaśī āhēs?) [informal, female]<br>
+                    Yes: हो (Ho)<br>
+                    No: नाही (Nāhī)<br>
+                    Please: कृपया (Kr̥payā)<br>
+                    Sorry: माफ करा (Māph karā)<br>
+                    Goodbye: विदा (Vidā)<br>
+
+                  </p>
+                </div>
+                <div class="carousel-item">
+                  <br>
+                  <br>
+                  
+                  <h4>Tamil</h4>
+                  <br>
+                  <p>
+                  Hello: வணக்கம் (Vaṇakkam)<br>
+                  Thank you: நன்றி (Naṉṟi)<br>
+                  How are you?: நீங்கள் எப்படி இருக்கிறீர்கள்? (Nāṅkaḷ eppaṭi irukkīrkaḷ?) [formal]<br>
+                  How are you?: நீ எப்படி இருக்குற (Nī eppaṭi irukkiṟa?) [informal]<br>
+                  Yes: ஆமாம் (Āmām)<br>
+                  No: இல்லை (Illai)<br>
+                  Please: தயவுசெய்து (Tayavu ceytu)<br>
+                  Sorry: மன்னிக்கவும் (Maṉṉikkavum)<br>
+                  Goodbye: மறுபடி சந்திக்கலாம் (Maṟupaṭi cantikkalām)<br>
+                  </p>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+              </div>
+
+            </div>
+            <br>
+            <br>
+            </div>
+            </div>
+            <div id="cul2" style="display: none;">
+                <p>This is the div for Culture 2</p>
+            </div>
+            <div id="cul3" style="display: none;">
+                <p>This is the div for Culture 3</p>
+            </div>
+            </center>
+          <script>
+            var divs = [null, document.getElementById("cul1"), document.getElementById("cul2"), document.getElementById("cul3")];
+            var cultures = ["", "Indian", "Culture 2", "Culture 3"];
+            var cul = 1;
+            reset();
+            function reset() {
+                divs[cul].style.display = "none";
+                cul = localStorage.getItem("Culture");
+                document.getElementById("dropdown").innerHTML = cultures[cul];
+                divs[cul].style.display = "block";
+            }
+            function check(c, ans) {
+                var radios = document.getElementsByName(c);
+                for (var i = 0; i < radios.length; i++) {
+                    if (radios[i].checked && radios[i].value==ans) {
+                        document.getElementById("output"+c).innerHTML = '<div class="alert alert-success" style="width:50%;" role="alert">Correct!</div>';
+                        return;
+                    } else if (radios[i].checked) {
+                        document.getElementById("output"+c).innerHTML = '<div class="alert alert-danger" style="width:50%;" role="alert">Incorrect!</div>';
+                        return
+                    }
+                }
+                document.getElementById("output"+c).innerHTML = '<div class="alert alert-warning" style="width:50%;" role="alert">Please select an option!</div>';
+            }
+          </script>
+
+
+          
+    </body>
+</html>

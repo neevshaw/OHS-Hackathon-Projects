@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>Celebrate</title>
+      <link rel="icon" type="image/x-icon" href="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/favicon.png?v=1725314450906">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </head>
+    <body style="background-color: blanchedalmond;">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="/">Cultur<span style="color:red;">ED</span></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav" style="position:absolute; transform: translate(-50%,-50%); top:50%; left:50%; font-size:20px;">
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/cuisine">Cuisine</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <strong><a class="nav-link active" href="#">Celebrate</a></strong>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/country">Country</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/cultivate">Cultivate</a>
+                  </li>
+                  <li class="nav-item" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link" href="/connect">Connect</a>
+                  </li>
+                  <li class="nav-item dropdown" style="margin-left:15px; margin-right: 15px;">
+                    <a class="nav-link dropdown-toggle" href="#" id="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Choose Culture!
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#" onclick="localStorage.setItem('Culture', 1); reset();">Indian</a></li>
+                      <li><a class="dropdown-item disabled" href="#" onclick="localStorage.setItem('Culture', 2); reset();">More Cultures Coming Soon!</a></li>
+                      
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>  
+          <center>
+              <div id="cul1" style="display: none;">
+                <div>
+                  <img width="100%" src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/holibg.png?v=1725304948907">
+                  <h1 style="font-size:100px; position:absolute; transform: translate(-50%, -50%); top: 45%; left: 50%; color: white;">Celebrate</h1>
+                </div>
+                <br>
+                <br>
+                <br>
+                <h1 style="font-size:45px;">About Indian Holidays</h1>
+                <p style="font-size:25px; width:60%;">Indian holidays reflect the country’s rich cultural, religious, and historical diversity. They are celebrated with enthusiasm across various regions and communities. Here are some examples!</p>
+                <br>
+            <br>
+            <h1 style="font-size:45px;">Popular Holidays</h1>
+            <br>
+            <div style="height:60%; display:flex;">
+              <div style="width:50%; align-content:center; align-items:center;">
+                <div style="width:70%; align-content:center;">
+                  <br>
+                  <p style="font-size: 16px; text-align: center;"><strong>Diwali</strong>, also known as Deepavali, is a major Hindu festival celebrated across India and in other countries with large Indian communities. It usually takes place in October or November and is known as the Festival of Lights. Diwali marks the victory of light over darkness and good over evil. The festival is characterized by the lighting of oil lamps or diyas, vibrant fireworks displays, and the decoration of homes with colorful rangoli designs. People clean and decorate their homes, exchange sweets and gifts, and engage in family gatherings and prayers. The festival often includes the worship of Lakshmi, the goddess of wealth, and Ganesha, the god of wisdom and prosperity.
+                    <br><br>You can celebrate Diwali by putting up lights around your house, making a rangoli, and most importantly, eating some sweets!</p>
+                </div>
+              </div>
+              <div style="width:50%; align-items:center; position: relative;">
+                <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/diwali.jpg?v=1725304945692" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); width:80%;">
+              </div>
+           </div>
+           <hr style="height:10px;">
+           <div style="height:60%; display:flex;">
+            <div style="width:50%; align-items:center; position: relative;">
+              <img src="https://cdn.glitch.global/a2a5a82d-9322-4e35-88f5-2a0330231c61/holi.jpg?v=1725304947826" style="position: absolute; z-index:1; top:50%; left:50%; transform: translate(-50%,-50%); width:80%;">
+            </div>
+            <div style="width:50%; align-content:center; align-items:center;">
+              <div style="width:70%; align-content:center;">
+                <br>
+                <p style="font-size: 16px; text-align: center;"><strong>Holi</strong>, often referred to as the Festival of Colors, is a vibrant and exuberant Hindu festival celebrated primarily in March. It marks the arrival of spring and the triumph of good over evil. During Holi, people throw colored powders and water at each other, dance, sing, and enjoy festive foods and drinks. The festival is characterized by its lively, joyous atmosphere, where traditional social norms are relaxed, and people of all backgrounds come together to celebrate. Holi also symbolizes the rekindling of relationships and the spirit of togetherness.
+                  <br><br>The best way to celebrate Holi is to get together with some friends throw color powder and spary water at each other. It is extremely fun once you try it!</p>
+              </div>
+            </div>
+              </div>
+              </div>
+            <div id="cul2" style="display: none;">
+                <p>This is the div for Culture 2</p>
+            </div>
+            <div id="cul3" style="display: none;">
+                <p>This is the div for Culture 3</p>
+            </div>
+          </center>
+          <script>
+            var divs = [null, document.getElementById("cul1"), document.getElementById("cul2"), document.getElementById("cul3")];
+            var cultures = ["", "Indian", "Culture 2", "Culture 3"];
+            var cul = 1;
+            reset();
+            function reset() {
+                divs[cul].style.display = "none";
+                cul = localStorage.getItem("Culture");
+                document.getElementById("dropdown").innerHTML = cultures[cul];
+                divs[cul].style.display = "block";
+            }
+          </script>
+    </body>
+</html>
