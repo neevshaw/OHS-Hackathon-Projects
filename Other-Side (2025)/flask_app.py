@@ -9,7 +9,7 @@ import os
 app = Flask(__name__)
 
 client = None
-API_KEY = "REDACTED_API_KEY"
+API_KEY = "EXAMPLE_API_KEY"
 gemini = genai.Client(api_key=API_KEY)
 user_info = {}
 modal = {}
