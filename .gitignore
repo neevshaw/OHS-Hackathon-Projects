@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# Local SQLite database (CulturED)
+*.db
+instance/
+
+# Instagram session and cached user data (OtherSide)
+Other-Side (2025)/*.json
