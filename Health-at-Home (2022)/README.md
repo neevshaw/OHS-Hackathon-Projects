@@ -12,13 +12,3 @@ Built during the COVID-19 pandemic, Health@Home recommends an over-the-counter m
 4. The page shows matching medications (Tylenol, Advil, Aleve, Miralax, Imodium, Mucinex, and others) with an age- or weight-based dose taken from standard package dosing tables. For severe symptoms it tells you to see a doctor.
 
 All logic runs in the browser. Nothing is sent to a server or stored.
-
-## Files
-
-- `index.html`: landing page with a background video
-- `questionnaire.html`: the symptom form and dosing logic
-- `aboutus.html`: project mission and explanation
-
-## Running
-
-Open `index.html` in a browser. No build step or server is needed.
