@@ -14,6 +14,6 @@ After you log in with your Instagram account, the dashboard lets you:
 ## Stack
 
 - Flask
-- [instagrapi](https://github.com/subzeroid/instagrapi), an unofficial Instagram API client
+- <a href="https://github.com/subzeroid/instagrapi" target="_blank">instagrapi</a>, an unofficial Instagram API client
 - Google Gemini (`gemini-2.5-flash`) through the `google-genai` SDK
 - Bootstrap 5
